@@ -1,0 +1,53 @@
+<svg
+  width="250"
+  height="64"
+  viewBox="0 0 250 64"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Logo Mark -->
+  <g transform="translate(0, 4)">
+    <circle
+      cx="28"
+      cy="28"
+      r="24"
+      stroke="#FFFFFF"
+      stroke-width="3"
+      fill="none"
+    />
+    <!-- Play icon -->
+    <path
+      d="M22 18 L22 38 L38 28 Z"
+      fill="#FFFFFF"
+    />
+    <!-- Music diagonal -->
+    <path
+      d="M40 40 L48 48"
+      stroke="#FFFFFF"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+  </g>
+
+  <!-- Tropiqk text as paths -->
+  <g transform="translate(70, 42)" fill="#FFFFFF">
+    <!-- T -->
+    <path d="M0 -30 H20 V-24 H13 V0 H7 V-24 H0 Z" />
+    <!-- r -->
+    <path d="M24 0 V-20 H30 V-17 C32 -20 36 -21 40 -21 V-15 H38 C34 -15 30 -13 30 -8 V0 H24 Z" />
+    <!-- o -->
+    <path d="M44 -10 C44 -18 50 -22 56 -22 C62 -22 68 -18 68 -10 C68 -2 62 2 56 2 C50 2 44 -2 44 -10 Z M50 -10 C50 -5 52 -3 56 -3 C60 -3 62 -5 62 -10 C62 -15 60 -17 56 -17 C52 -17 50 -15 50 -10 Z" />
+    <!-- p -->
+    <path d="M72 -20 H78 V-17 C80 -20 84 -22 88 -22 C94 -22 100 -17 100 -10 C100 -3 94 2 88 2 C84 2 80 0 78 -3 V12 H72 Z M78 -10 C78 -5 81 -3 85 -3 C89 -3 94 -5 94 -10 C94 -15 89 -17 85 -17 C81 -17 78 -15 78 -10 Z" />
+    <!-- i -->
+    <path d="M104 -20 H110 V0 H104 Z M104 -27 H110 V-22 H104 Z" />
+    <!-- q -->
+    <path d="M114 -10 C114 -18 120 -22 126 -22 C130 -22 134 -20 136 -17 V-20 H142 V12 H136 V-3 C134 0 130 2 126 2 C120 2 114 -3 114 -10 Z M120 -10 C120 -5 123 -3 127 -3 C131 -3 136 -5 136 -10 C136 -15 131 -17 127 -17 C123 -17 120 -15 120 -10 Z" />
+    <!-- k - vertical stem -->
+    <path d="M146 -30 H152 V0 H146 Z" />
+    <!-- k - upper diagonal -->
+    <path d="M152 -10 L166 -20 H174 L158 -8 Z" />
+    <!-- k - lower diagonal -->
+    <path d="M158 -8 L174 0 H166 L152 -10 Z" />
+  </g>
+</svg>
